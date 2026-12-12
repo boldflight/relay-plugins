@@ -1,0 +1,16 @@
+{
+  "name": "relay",
+  "version": "0.3.3",
+  "description": "Prepare for meetings, get a daily briefing, and save your work in Relay.",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "skills": [
+      "./plugins/relay/skills"
+    ],
+    "extensions": [
+      "./plugins/relay/pi.ts"
+    ]
+  }
+}
