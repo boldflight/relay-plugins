@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "relay": {
+      "type": "http",
+      "url": "https://relaynotes.com/api/v1/mcp",
+      "scopes": [
+        "relay:read",
+        "relay:write"
+      ],
+      "oauth_resource": "https://relaynotes.com/api/v1/mcp"
+    }
+  }
+}

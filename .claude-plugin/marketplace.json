@@ -1,0 +1,13 @@
+{
+  "name": "relay-notes",
+  "owner": {
+    "name": "Relay"
+  },
+  "plugins": [
+    {
+      "name": "relay",
+      "source": "./plugins/relay",
+      "description": "Prepare for meetings, get a daily briefing, and save your work in Relay."
+    }
+  ]
+}

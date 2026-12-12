@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "relay": {
+      "serverUrl": "https://relaynotes.com/api/v1/mcp"
+    }
+  }
+}

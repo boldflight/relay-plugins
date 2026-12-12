@@ -1,0 +1,38 @@
+{
+  "name": "relay",
+  "version": "0.3.2",
+  "description": "Prepare for meetings, get a daily briefing, and save your work in Relay.",
+  "author": {
+    "name": "Relay",
+    "url": "https://www.relaynotes.com"
+  },
+  "homepage": "https://www.relaynotes.com",
+  "keywords": [
+    "relay",
+    "mcp",
+    "relational-intelligence",
+    "meetings",
+    "crm"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Relay",
+    "shortDescription": "Use Relay's relational intelligence from Codex.",
+    "longDescription": "Connect Codex to Relay's MCP server and bundle playbooks for composing people, notes, events, briefings, journeys, matching, canvases, and views.",
+    "developerName": "Relay",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write",
+      "MCP",
+      "Skills"
+    ],
+    "websiteURL": "https://www.relaynotes.com",
+    "defaultPrompt": [
+      "Create a Relay meeting with notes attached.",
+      "Give me a Relay briefing for today.",
+      "Use Relay to compose a view for this group."
+    ]
+  },
+  "mcpServers": "./.mcp.json"
+}
